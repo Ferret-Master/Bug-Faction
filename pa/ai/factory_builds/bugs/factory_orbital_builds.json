@@ -223,7 +223,7 @@
           },
           {
             "test_type": "UnitCount",
-            "unit_type_string0": "(Orbital & Basic & Fighter) - Mobile",
+            "unit_type_string0": "(Orbital & Basic & Fighter) - Mobile - Structure",
             "compare0": "==",
             "value0": 0
           }
@@ -257,7 +257,7 @@
           },
           {
             "test_type": "UnitCount",
-            "unit_type_string0": "(Orbital & Basic & Fighter) - Mobile",
+            "unit_type_string0": "(Orbital & Basic & Fighter) - Mobile - Structure",
             "compare0": "==",
             "value0": 0
           }
@@ -280,7 +280,7 @@
           },
           {
             "test_type": "UnitCount",
-            "unit_type_string0": "(Orbital & Basic & Fighter) - Mobile",
+            "unit_type_string0": "(Orbital & Basic & Fighter) - Mobile - Structure",
             "compare0": "==",
             "value0": 0
           }
@@ -298,7 +298,7 @@
           },
           {
             "test_type": "UnitCount",
-            "unit_type_string0": "(Orbital & Basic & Fighter) - Mobile",
+            "unit_type_string0": "(Orbital & Basic & Fighter) - Mobile - Structure",
             "compare0": "==",
             "value0": 0
           }
@@ -331,7 +331,7 @@
           },
           {
             "test_type": "UnitCount",
-            "unit_type_string0": "(Orbital & Basic & Fighter) - Mobile",
+            "unit_type_string0": "(Orbital & Basic & Fighter) - Mobile - Structure",
             "compare0": ">",
             "value0": 0
           }
@@ -365,7 +365,7 @@
           },
           {
             "test_type": "UnitCount",
-            "unit_type_string0": "(Orbital & Basic & Fighter) - Mobile",
+            "unit_type_string0": "(Orbital & Basic & Fighter) - Mobile - Structure",
             "compare0": ">",
             "value0": 0
           }
@@ -388,7 +388,7 @@
           },
           {
             "test_type": "UnitCount",
-            "unit_type_string0": "(Orbital & Basic & Fighter) - Mobile",
+            "unit_type_string0": "(Orbital & Basic & Fighter) - Mobile - Structure",
             "compare0": ">",
             "value0": 0
           }
@@ -406,7 +406,7 @@
           },
           {
             "test_type": "UnitCount",
-            "unit_type_string0": "(Orbital & Basic & Fighter) - Mobile",
+            "unit_type_string0": "(Orbital & Basic & Fighter) - Mobile - Structure",
             "compare0": ">",
             "value0": 0
           }
@@ -439,7 +439,7 @@
           },
           {
             "test_type": "UnitCount",
-            "unit_type_string0": "(Orbital & Advanced & Fighter) - Mobile",
+            "unit_type_string0": "(Orbital & Advanced & Fighter) - Mobile - Structure",
             "compare0": ">",
             "value0": 0
           }
@@ -473,7 +473,7 @@
           },
           {
             "test_type": "UnitCount",
-            "unit_type_string0": "(Orbital & Advanced & Fighter) - Mobile",
+            "unit_type_string0": "(Orbital & Advanced & Fighter) - Mobile - Structure",
             "compare0": ">",
             "value0": 0
           }
@@ -496,7 +496,7 @@
           },
           {
             "test_type": "UnitCount",
-            "unit_type_string0": "(Orbital & Advanced & Fighter) - Mobile",
+            "unit_type_string0": "(Orbital & Advanced & Fighter) - Mobile - Structure",
             "compare0": ">",
             "value0": 0
           }
@@ -514,7 +514,7 @@
           },
           {
             "test_type": "UnitCount",
-            "unit_type_string0": "(Orbital & Advanced & Fighter) - Mobile",
+            "unit_type_string0": "(Orbital & Advanced & Fighter) - Mobile - Structure",
             "compare0": ">",
             "value0": 0
           }
@@ -552,7 +552,7 @@
           },
           {
             "test_type": "UnitCount",
-            "unit_type_string0": "(Orbital & Advanced & Heavy) - Mobile",
+            "unit_type_string0": "(Orbital & Advanced & Heavy) - Mobile - Structure",
             "compare0": ">",
             "value0": 0
           }
@@ -586,7 +586,7 @@
           },
           {
             "test_type": "UnitCount",
-            "unit_type_string0": "(Orbital & Advanced & LaserPlatform) - Mobile",
+            "unit_type_string0": "(Orbital & Advanced & LaserPlatform) - Mobile - Structure",
             "compare0": ">",
             "value0": 0
           }
@@ -647,7 +647,7 @@
           },
           {
             "test_type": "UnitCount",
-            "unit_type_string0": "(Orbital & Advanced & Radar) - Mobile",
+            "unit_type_string0": "(Orbital & Advanced & Radar) - Mobile - Structure",
             "compare0": ">",
             "value0": 0
           }
@@ -676,7 +676,7 @@
           },
           {
             "test_type": "UnitCount",
-            "unit_type_string0": "(Orbital & Advanced & Radar) - Mobile",
+            "unit_type_string0": "(Orbital & Advanced & Radar) - Mobile - Structure",
             "compare0": ">",
             "value0": 0
           }
