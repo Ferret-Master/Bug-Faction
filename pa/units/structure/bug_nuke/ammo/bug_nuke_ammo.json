@@ -9,7 +9,7 @@
     "burn_radius": 137,
     "collision_check": "ground",
     "cruise_height": 100,
-    "damage": 0,
+    "damage": 1,
     "damage_volume": {
       "initial_radius": 20.0,
       "radius_velocity": 200.0,
