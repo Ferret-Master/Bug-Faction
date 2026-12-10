@@ -92,7 +92,7 @@
           },
           {
             "test_type": "UnitCountOnPlanet",
-            "unit_type_string0": "Fabber - (Naval & Orbital)",
+            "unit_type_string0": "Fabber - Orbital",
             "compare0": ">=",
             "value0": 3
           },
@@ -127,7 +127,7 @@
           },
           {
             "test_type": "UnitCountOnPlanet",
-            "unit_type_string0": "Fabber",
+            "unit_type_string0": "Fabber - Orbital",
             "compare0": ">=",
             "value0": 2
           },
@@ -162,7 +162,7 @@
           },
           {
             "test_type": "UnitCountOnPlanet",
-            "unit_type_string0": "Fabber",
+            "unit_type_string0": "Fabber - Orbital",
             "compare0": ">=",
             "value0": 2
           },
