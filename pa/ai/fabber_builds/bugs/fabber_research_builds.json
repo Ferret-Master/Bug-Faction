@@ -30,12 +30,6 @@
           },
           {
             "test_type": "UnitCount",
-            "unit_type_string0": "(Factory & Bot & Basic) - Orbital",
-            "compare0": "==",
-            "value0": 0
-          },
-          {
-            "test_type": "UnitCount",
             "unit_type_string0": "Custom2 & Bot & Factory & Construction",
             "compare0": ">",
             "value0": 0
