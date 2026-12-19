@@ -892,6 +892,12 @@
             "test_type": "CanAffordBuildDemand"
           },
           {
+            "test_type": "SystemThreat",
+            "string0": "Air",
+            "compare0": ">",
+            "value0": 0
+          },
+          {
             "test_type": "UnitRatioOnPlanet",
             "unit_type_string0": "(Tank | Bot) & AirDefense & Offense & Mobile",
             "unit_type_string1": "((Tank | Bot) & Offense & Mobile) - Fabber",
@@ -1378,6 +1384,12 @@
           },
           {
             "test_type": "CanAffordBuildDemand"
+          },
+          {
+            "test_type": "SystemThreat",
+            "string0": "Air",
+            "compare0": ">",
+            "value0": 0
           },
           {
             "test_type": "UnitRatioOnPlanet",
